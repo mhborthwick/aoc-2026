@@ -1,0 +1,12 @@
+{
+  "name": "aoc-2026",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "day": "node -e \"import('./day-' + process.argv[1].padStart(2, '0') + '/solution.ts').then(m => m.solution()).then(console.log)\""
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "vitest": "^5.1.2"
+  }
+}
